@@ -19,5 +19,6 @@ Hier haben alle mitgewirkt, die zu diesem Projekt beigetragen haben:
 - Tim Oesterreich (Git-Lehrling)
 - Jinx M.
 - Lindan Mlambo (Studentin)
+- Philipp Hofmann
 [Füge hier deinen Namen hinzu, wenn du das Repository geklont hast und ein Rezept hinzugefügt hast!]
 
