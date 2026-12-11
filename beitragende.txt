@@ -25,6 +25,7 @@ Hier haben alle mitgewirkt, die zu diesem Projekt beigetragen haben:
 - Wolfgang Schwanke
 - Erik Beuscher
 - Elena van Hees(DBE Academy Studentin)
+- Bastian Boes
 
 [Füge hier deinen Namen hinzu, wenn du das Repository geklont hast und ein Rezept hinzugefügt hast!]
 
